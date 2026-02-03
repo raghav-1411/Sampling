@@ -1,4 +1,4 @@
-# Sampling Assignment – Machine Learning
+# Sampling  – Machine Learning
 
 ## Student Details
 - **Name:** Raghav Chhabra  
